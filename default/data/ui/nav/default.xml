@@ -1,0 +1,7 @@
+<nav search_view="search" color="#2DD4BF">
+  <view name="overview" default="true" />
+  <view name="lag" />
+  <view name="utc" />
+  <view name="guide" />
+  <view name="search" />
+</nav>
